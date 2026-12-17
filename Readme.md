@@ -1,15 +1,10 @@
 <h1 align="center">Hi 👋, I'm Vincenzo Chiovaro</h1>
-<h3 align="center">Software Engineer</h3>
+<h3 align="center">Software Engineer | Applied AI & Intelligent Systems</h3>
 
 <p align="center">
-I work with .NET, Azure, and JavaScript, while staying curious about low-level mechanics and understanding what happens under the hood.
-</p>
+Building software with a growing focus on applied AI. Interested in understanding technology beneath the abstractions and how AI can solve real-world problems.</p>
 
 <img align="right" alt="Coding" width="200" src="https://cdn-icons-png.flaticon.com/512/4191/4191039.png">
-
-🍕 Currently working on [The Pizza Database](https://github.com/vincenzochiovaro/the-pizza-database)  
-
-📚 Join the giveaway for a chance to get a FREE copy of my book 👉 [Vincenzo - hub](https://vincenzochiovaro.github.io/vincenzo-hub/index.html)  
 
 ---
 
